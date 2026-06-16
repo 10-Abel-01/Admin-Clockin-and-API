@@ -1,0 +1,9 @@
+Options -Indexes
+
+RewriteEngine On
+RewriteRule ^(config|core|logs) - [F,L]
+
+<FilesMatch "\.(log|txt|sql)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>

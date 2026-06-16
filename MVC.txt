@@ -1,0 +1,173 @@
+lib/
+│
+├── core/
+│   │    
+│   ├── routes/
+│   │   └── route_app.dart
+│   │    
+│   └── themes/
+│       └── app_theme.dart
+│
+├── utils/
+│   └── logger.dart
+│
+├── model/
+│   └── model_clockin.dart
+│   └── model_clockout.dart
+│   └── model_dashboard.dart
+│   └── model_jabatan.dart
+│   └── model_kuota_cuti.dart
+│   └── model_login.dart
+│   └── model_profile.dart
+│   └── model_visit.dart
+│
+├── View/
+│   ├── pages/
+│   │   ├── dashboard/
+│   │   │   ├── controller_dashboard.dart
+│   │   │   ├── dashboard_page.dart
+│   │   │   └── menu_item_page/
+│   │   │       └── izin_page.dart
+│   │   │       └── lembur_page.dart
+│   │   │       └── controller_lembur.dart
+│   │   │       └── controller_izin.dart
+│   │   │       └── form_menut_item/
+│   │   │           └── izin_form_page.dart
+│   │   │           └── lembur_form_page.dart
+│   │   │           └── controller_form/
+│   │   │           └── controller_form_izin.dart
+│   │   │           └── controller_form_lembur.dart
+│   │   │ 
+│   │   ├── absensi/
+│   │   │   ├── absensi_page.dart
+│   │   │   ├── controller_absensi.dart
+│   │   │   └── clockin/
+│   │   │       └── clockin_page.dart
+│   │   │       └── controller_clockin.dart
+│   │   │       
+│   │   │        
+│   │   │        
+│   │   ├── login/
+│   │	│	└── login_page.dart
+│   │	│   └── controller_login.dart
+│   │	│
+│   │   ├── profile/
+│   │	│	└── profile_page.dart
+│   │	│   └── controller_profile.dart
+│   │	│
+│   │	└── splash/
+│   │	    └── splash_screen.dart
+│   │	
+│   │	
+│   │   
+│   └── components/
+│       └── custom_bottom_nav.dart
+│
+└── main.dart
+
+
+
+struktur api:
+clockin/
+├── clockin-api/
+│   ├── config/
+│   │   └── connect.php
+│   ├── core/                
+│   │   └── auth.php
+│   ├── logs/                
+│   │   └── private_error_log_xyz123.log
+│   ├── storage/             
+│   │   ├── absensi/         
+│   │   ├── visit/
+│   │   ├── lembur/
+│   │   ├── izin/
+│   │   ├── profil/
+│   │   └── .htaccess
+│   ├── public/
+│   │   ├── api-absensi-keluar.php
+│   │   ├── api-absensi.php
+│   │   ├── api-history-absen.php
+│   │   ├── api-izin.php
+│   │   ├── api-jabatan.php
+│   │   ├── api-jadwal-bulanan.php
+│   │   ├── api-kuota-cuti.php
+│   │   ├── api-lembur.php
+│   │   ├── api-login.php
+│   │   ├── api-logout.php
+│   │   ├── api-profile.php
+│   │   ├── api-shift.php
+│   │   └── api-visit.php
+│   └── .htaccess           
+
+struktur admin:
+
+├── template/
+│    ├── component/
+│    │   ├── delete/
+│    │   │   ├── delete-absen.php
+│    │   │   ├── delete-izin.php
+│    │   │   ├── delete-jadwal-shift.php
+│    │   │   ├── delete-lembur.php
+│    │   │   ├── delete-shift.php
+│    │   │   └── delete-user.php
+│    │   ├── edit/
+│    │   │   ├── edit-cuti.php
+│    │   │   ├── edit-izin-status.php
+│    │   │   ├── edit-izin.php
+│    │   │   ├── edit-jadwal-shift.php
+│    │   │   ├── edit-shift.php
+│    │   │   ├── edit-user.php
+│    │   │   └── style/
+│    │   │      ├── cuti.css
+│    │   │      └── user.css
+│    │   ├── insert/
+│    │   │   └── insert-cuti.php
+│    │   │
+│    │   ├── conf-shift-bulanan.php
+│    │   ├── conf-shift.php
+│    │   ├── conf.php
+│    │   ├── logout.php
+│    │   ├── auth-check.php
+│    │   └── rekap-tahunan.php
+│    │
+│    ├── core/                
+│    │   ├── conf.js
+│    │   └── form-rekap.js
+│    ├── style/                
+│    │   ├── absen-style.css
+│    │   ├── cuti-style.css
+│    │   ├── dashboard-style.css
+│    │   ├── izin-style.css
+│    │   ├── jabatan-style.css
+│    │   ├── lembur-style.css
+│    │   ├── main-style.css
+│    │   ├── rekap-absen-style.css
+│    │   ├── shift-style.css
+│    │   └── user-style.css
+│    ├── utils/             
+│    │   ├── rss.absen.php         
+│    │   ├── rss-cuti.php
+│    │   ├── rss-izin.php
+│    │   ├── rss-jabatan.php
+│    │   ├── rss-karyawan.php
+│    │   ├── rss-lembur.php
+│    │   ├── rss-shift.php
+│    │   └── rss-user.php
+│    │
+│    ├── absen.php
+│    ├── config.php
+│    ├── cuti.php
+│    ├── dashboard.php
+│    ├── index.php
+│    ├── izin.php
+│    ├── jabatan.php
+│    ├── lembur.php
+│    ├── navbar.php
+│    ├── rekap-absen.php
+│    ├── shift.php
+│    └── user.php
+│
+├── .htaccess
+├── index.php
+└── README.md
+

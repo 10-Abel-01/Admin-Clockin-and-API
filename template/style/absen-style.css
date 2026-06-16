@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Poppins, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  height: fit-content;
+  overflow-x: hidden;
+}
+
+/* konten utama */
+.main-user {
+  max-width: 95%;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+.main-user h1 {
+  text-align: center;
+  font-size: 30px;
+  color: #2c3e50;
+  margin-bottom: 25px;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+}
+.table thead {
+  background-color: #007bff;
+  color: #fff;
+}
+.table th,
+.table td {
+  padding: 12px 15px;
+  text-align: center;
+  vertical-align: middle;
+  border-bottom: 1px solid #dee2e6;
+}
+.table img {
+  border-radius: 8px;
+  max-width: 80px;
+  height: auto;
+}
+.table a {
+  color: #dc3545;
+  text-decoration: none;
+  font-weight: bold;
+}
+.table a:hover {
+  text-decoration: underline;
+  color: #a71d2a;
+}
+.main-user input[type="text"] {
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  border: 2px solid #ced4da;
+  border-radius: 8px;
+}
+.main-user .cari {
+  width: 100%;  
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1.5px solid black;
+}
+
+/* responsif */
+@media (max-width: 768px) {
+  .main-user {
+    padding: 15px;
+  }
+  .table th,
+  .table td {
+    font-size: 14px;
+    padding: 10px;
+  }
+  .main-user h1 {
+    font-size: 24px;
+  }
+}

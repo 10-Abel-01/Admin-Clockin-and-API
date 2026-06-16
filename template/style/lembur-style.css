@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Poppins, sans-serif;
+  background-color: #f4f6f9;
+  color: #343a40;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* konten utama */
+.main-lembur .container h1 {
+  text-align: center;
+}
+.main-lembur .container form input[type="text"] {
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  border: 2px solid #ced4da;
+  border-radius: 8px;
+}
+.main-lembur .container form button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1.5px solid black;
+}
+.container {
+  background-color: #fff;
+  padding: 30px;
+  margin: 40px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 1000px;
+}
+.container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #2c3e50;
+}
+.table {
+  width: 100%;
+  background-color: #ffffff;
+  border-collapse: collapse;
+}
+.table thead {
+  background-color: #007bff;
+  color: white;
+}
+.table thead th {
+  padding: 12px;
+  text-align: center;
+}
+.table tbody td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #dee2e6;
+}
+.table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+.btn {
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 5px;
+  transition: 0.2s;
+}
+.btn-success {
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+}
+.btn-success:hover {
+  background-color: #218838;
+}
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+}
+.btn-danger:hover {
+  background-color: #c82333;
+}
+.form-section {
+  margin-top: 40px;
+}
+.form-section h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #007bff;
+}
+.line {
+  margin-bottom: 20px;
+}
+.line label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #495057;
+}
+.line input,
+.line select,
+.line textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+/* responsif */
+@media (max-width: 768px) {
+  .table thead {
+    display: none;
+  }
+
+  .table,
+  .table tbody,
+  .table tr,
+  .table td {
+    display: block;
+    width: 100%;
+  }
+
+  .table tr {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+  }
+
+  .table td {
+    text-align: left;
+    position: relative;
+    padding-left: 50%;
+  }
+
+  .table td::before {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+
+  /* You can customize these if you know the column order */
+}

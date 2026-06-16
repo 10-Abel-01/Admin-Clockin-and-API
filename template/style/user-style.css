@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Poppins, sans-serif;
+  background-color: #f1f4f6;
+  color: #333;
+  min-height: 100vh;
+  height: fit-content;
+  overflow-x: hidden;
+}
+
+/* konten utama */
+.main-user {
+  padding: 40px 20px;
+  /* max-width: 1200px; */
+  margin: 0 auto;
+}
+h1 {
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #343a40;
+}
+.detail-user {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 70%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 auto;
+  max-width: 100%;
+}
+.table th,
+.table td {
+  vertical-align: middle;
+  text-align: center;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+}
+.table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #495057;
+}
+.table img {
+  max-width: 80px;
+  border-radius: 6px;
+  height: auto;
+  object-fit: cover;
+}
+.main-user form {
+  padding: 20px;
+}
+.main-user input[type="text"] {
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  border: 2px solid #ced4da;
+  border-radius: 8px;
+}
+.main-user button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1.5px solid black;
+}
+.btn-warning {
+  font-weight: bold;
+  color: solid black;
+  text-decoration: none;
+  padding: 5px 15px;
+  border-radius: 10px;
+  margin: 5px;
+  display: block;
+}
+.btn-danger {
+  color: solid black;
+  text-decoration: none;
+  padding: 5px 7px;
+  border-radius: 10px;
+  margin: 5px;
+  display: block;
+}
+
+/* responsif */
+@media (max-width: 768px) {
+  .detail-user {
+    padding: 15px;
+  }
+
+  .table th,
+  .table td {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+
+  .btn-custom {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+}
