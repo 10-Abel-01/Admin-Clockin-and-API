@@ -21,6 +21,7 @@ if ($filter !== '') {
     }
 }
 
+// kondisi untuk query office dan visit
 $office_conds = ["(k.nama_karyawan LIKE ? OR a.tanggal_hadir LIKE ?)"];
 $office_params = [$search_param, $search_param];
 if ($filter_type === 'k') {
@@ -33,7 +34,7 @@ if ($filter_type === 'k') {
     $office_conds[] = "'office' = ?";
     $office_params[] = $filter_value;
 }
-
+// visit
 $visit_conds = ["(k.nama_karyawan LIKE ? OR v.tanggal_visit LIKE ?)"];
 $visit_params = [$search_param, $search_param];
 if ($filter_type === 'k') {
@@ -84,11 +85,11 @@ $sql_visit = "SELECT
 $sql = $sql_office . "\nUNION ALL\n" . $sql_visit . "\nORDER BY tanggal_hadir DESC, jam_absen_masuk DESC";
 
 $stmt = $conn->prepare($sql);
-// Merge params in order for binding
+// Gabungkan parameter secara berurutan untuk pengikatan
 $all_params = array_merge($office_params, $visit_params);
 $types = str_repeat('s', count($all_params));
 if (count($all_params) > 0) {
-    // bind_param requires references
+    // bind_param perlu referensi
     $bind_names[] = $types;
     for ($i = 0; $i < count($all_params); $i++) {
         $bind_name = 'bind' . $i;

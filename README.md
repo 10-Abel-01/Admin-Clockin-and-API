@@ -11,19 +11,19 @@ Dashboard admin berbasis web untuk manajemen karyawan, absensi, izin, lembur, sh
 | Backend | PHP Native |
 | Database | MySQL |
 | Frontend | HTML, CSS (custom), JavaScript |
-| Server | Apache / Laragon / cPanel |
+| Server | Apache / Laragon |
 | Auth | Session PHP |
 
 ---
 
-## Struktur Proyek
+## Struktur Proyek admin
 
 ```
 template/
 ├── component/
-│   ├── delete/          # Handler hapus data (absen, izin, shift, dll)
-│   ├── edit/            # Handler edit data + stylesheet komponen
-│   └── insert/          # Handler tambah data baru
+│   ├── delete/                 # Handler hapus data (absen, izin, shift, dll)
+│   ├── edit/                   # Handler edit data + stylesheet komponen
+│   └── insert/                 # Handler tambah data baru
 │   ├── conf.php                # Konfigurasi koneksi utama
 │   ├── auth-check.php          # Middleware cek session admin
 │   ├── logout.php              # Handler logout
@@ -67,6 +67,7 @@ template/
 ```bash
 # 1. Clone / copy folder ke htdocs
 cp -r clockin/ /xampp/htdocs/
+cp -r clockin/ /laragon/www/
 
 # 2. Import database
 # Buka phpMyAdmin → Create database 'clockin' → Import clockin_rev.sql

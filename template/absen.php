@@ -58,7 +58,8 @@ include "component/auth-check.php";
                                 } ?>
                             </optgroup>
                             <optgroup label="Tipe Absen">
-                                <?php $t_off = 't_office'; $t_vi = 't_visit'; ?>
+                                <?php $t_off = 't_office';
+                                $t_vi = 't_visit'; ?>
                                 <option value="<?php echo $t_off; ?>" <?php echo (isset($_GET['filter']) && $_GET['filter'] === $t_off) ? 'selected' : ''; ?>>Office</option>
                                 <option value="<?php echo $t_vi; ?>" <?php echo (isset($_GET['filter']) && $_GET['filter'] === $t_vi) ? 'selected' : ''; ?>>Visit</option>
                             </optgroup>
@@ -94,16 +95,33 @@ include "component/auth-check.php";
         });
         try {
             var ws = wb.Sheets[wb.SheetNames[0]];
-            ws['!cols'] = [
-                { wch: 6 }, 
-                { wch: 30 }, 
-                { wch: 20 }, 
-                { wch: 14 }, 
-                { wch: 12 }, 
-                { wch: 12 }, 
-                { wch: 10 }, 
-                { wch: 40 }, 
-                { wch: 12 }  
+            ws['!cols'] = [{
+                    wch: 6
+                },
+                {
+                    wch: 30
+                },
+                {
+                    wch: 20
+                },
+                {
+                    wch: 14
+                },
+                {
+                    wch: 12
+                },
+                {
+                    wch: 12
+                },
+                {
+                    wch: 10
+                },
+                {
+                    wch: 40
+                },
+                {
+                    wch: 12
+                }
             ];
         } catch (e) {
             console.warn('Could not set column widths', e);
