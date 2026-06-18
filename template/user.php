@@ -38,7 +38,7 @@ include "component/auth-check.php";
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <script>
   function exportToExcel(tableID, filename) {
-    var table = document.getElementById(tableID);G
+    var table = document.getElementById(tableID);
     if (!table) {
       alert("Tabel tidak ditemukan: " + tableID);
       return;
