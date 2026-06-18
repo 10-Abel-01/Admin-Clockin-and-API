@@ -71,7 +71,7 @@ require "component/auth-check.php";
         </div>
         <div class="line">
           <label>Kata Sandi Akun CLockin</label><br>
-          <input style="width: 100%;" type="password" id="password" name="kata_sandi" placeholder="Masukkan kata sandi" required><br>
+          <input type="password" id="password" name="kata_sandi" placeholder="Masukkan kata sandi" required><br>
           <input type="checkbox" id="show-password" onclick="togglePassword()"> Show Password
         </div>
         <div class="line">

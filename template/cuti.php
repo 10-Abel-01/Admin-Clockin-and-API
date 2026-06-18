@@ -18,6 +18,7 @@ include "component/auth-check.php";
   include "navbar.php";
   ?>
   <div class="ck-content mt-6">
+    <div class="container">
     <h2><strong>Tambahkan Kuota Cuti Karyawan</strong></h2>
     <form action="component/insert/insert-cuti.php" method="POST" class="mb-4">
       <div class="mb-3">

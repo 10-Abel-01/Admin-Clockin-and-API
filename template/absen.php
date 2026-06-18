@@ -18,7 +18,7 @@ include "component/auth-check.php";
     include "navbar.php";
     ?>
     <div class="ck-content">
-        <div class="detail-user">
+        <div class="detail-absen">
             <h1><strong>Data Absensi Karyawan</strong></h1>
             <?php
             require_once __DIR__ . "/../clockin-api/config/connect.php";
@@ -47,21 +47,21 @@ include "component/auth-check.php";
 
                 <div class="row mt-2">
                     <div class="col-12">
-                        <label class="form-label">Urut berdasarkan (Karyawan | Tipe)</label>
+                        <label class="form-label">Filter berdasarkan (Karyawan | Tipe)</label>
                         <select name="filter" class="form-select">
                             <option value="" <?php echo (isset($_GET['filter']) && $_GET['filter'] === '') || !isset($_GET['filter']) ? 'selected' : ''; ?>>Semua</option>
+                            <optgroup label="Tipe Absen">
+                                <?php $t_off = 't_office';
+                                $t_vi = 't_visit'; ?>
+                                <option value="<?php echo $t_off; ?>" <?php echo (isset($_GET['filter']) && $_GET['filter'] === $t_off) ? 'selected' : ''; ?>>Office</option>
+                                <option value="<?php echo $t_vi; ?>" <?php echo (isset($_GET['filter']) && $_GET['filter'] === $t_vi) ? 'selected' : ''; ?>>Visit</option>
+                            </optgroup>
                             <optgroup label="Karyawan">
                                 <?php foreach ($kary_list as $k) {
                                     $val = 'k_' . $k['id_karyawan'];
                                     $sel = (isset($_GET['filter']) && $_GET['filter'] === $val) ? 'selected' : '';
                                     echo "<option value='" . $val . "' $sel>" . htmlspecialchars($k['nama_karyawan']) . "</option>";
                                 } ?>
-                            </optgroup>
-                            <optgroup label="Tipe Absen">
-                                <?php $t_off = 't_office';
-                                $t_vi = 't_visit'; ?>
-                                <option value="<?php echo $t_off; ?>" <?php echo (isset($_GET['filter']) && $_GET['filter'] === $t_off) ? 'selected' : ''; ?>>Office</option>
-                                <option value="<?php echo $t_vi; ?>" <?php echo (isset($_GET['filter']) && $_GET['filter'] === $t_vi) ? 'selected' : ''; ?>>Visit</option>
                             </optgroup>
                         </select>
                     </div>

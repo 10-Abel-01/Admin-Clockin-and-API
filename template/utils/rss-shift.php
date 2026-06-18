@@ -1,4 +1,4 @@
-<div class="form-bulanan col-md-6 mb-4">
+<div class="form-bulanan col-md-5 mb-4" style="margin: 0 auto;">
     <div class="card shadow-sm h-100">
         <div class="card-header bg-secondary text-white">
             <h5 class="mb-0">Atur Shift Bulanan</h5>
@@ -6,7 +6,7 @@
         <div class="card-body">
             <form action="component/conf-shift-bulanan.php" method="post">
                 <div class="row">
-                    <div class="col-md-6 mb-3">
+                    <div class="col-md-6 mb-4">
                         <label class="form-label">Bulan</label>
                         <select name="bulan" class="form-select" required>
                             <?php
@@ -43,7 +43,7 @@
     </div>
 </div>
 
-<div class="col-md-12">
+<div class="col-md-12" style="margin-top: 100px;">
     <div class="card shadow-sm mb-4">
         <div class="card-header bg-info text-white">
             <h5 class="mb-0">Data Master Shift</h5>
@@ -75,7 +75,7 @@
     </div>
 </div>
 
-<div class="col-md-12">
+<div class="col-md-12" style="margin-top: 20px;">
     <div class="card shadow-sm">
         <div class="card-header bg-dark text-white">
             <h5 class="mb-0">Data Jadwal Shift Bulanan Terdaftar</h5>

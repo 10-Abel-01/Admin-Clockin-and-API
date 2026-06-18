@@ -58,6 +58,7 @@ body {
 .line input[type="number"],
 .line input[type="date"],
 .line input[type="file"],
+.line input[type="password"],
 .line select {
   width: 100%;
   padding: 10px 14px;

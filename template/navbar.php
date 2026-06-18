@@ -149,8 +149,8 @@ $navItems = [
     padding: 2rem;
     min-height: calc(100vh - 60px);
     transition: margin-left 0.25s ease;
+    /* tidak perlu flex */
   }
-
   /* Overlay mobile */
   .ck-overlay {
     display: none;
