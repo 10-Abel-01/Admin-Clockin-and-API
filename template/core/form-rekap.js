@@ -107,12 +107,12 @@ document.addEventListener('DOMContentLoaded', function () {
     try {
       const ws = wb.Sheets[wb.SheetNames[0]];
       ws['!cols'] = [
-        { wch: 6 }, 
-        { wch: 30 }, 
-        { wch: 20 }, 
-        { wch: 14 }, 
-        { wch: 12 }, 
-        { wch: 12 }, 
+        { wch: 6 },
+        { wch: 30 },
+        { wch: 20 },
+        { wch: 14 },
+        { wch: 12 },
+        { wch: 12 },
         { wch: 10 }
       ];
     } catch (e) {

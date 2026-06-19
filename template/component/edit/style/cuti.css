@@ -1,70 +1,73 @@
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 body {
-    background-color: #f8f9fa;
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 30px;
-    overflow-x: hidden;
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 30px;
+  overflow-x: hidden;
 }
-
 
 /* main content */
 .main-edit-user {
-    text-align: center;
+  text-align: center;
 }
 .container {
-    background-color: #ffffff;
-    border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    margin: auto;
-    max-width: 600px;
-    padding: 20px;
-    text-align: left;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin: auto;
+  max-width: 600px;
+  padding: 20px;
+  text-align: left;
 }
 .container .box label {
-    display: block;
-    padding: 10px 0 5px 0;
+  display: block;
+  padding: 10px 0 5px 0;
 }
 .container .box input[type="text"],
 .container .box input[type="email"],
 .container .box input[type="password"] {
-    border: 1px solid #ced4da;
-    border-radius: 4px;
-    font-size: 16px;
-    padding: 10px;
-    margin-bottom: 10px;
-    width: 100%;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 16px;
+  padding: 10px;
+  margin-bottom: 10px;
+  width: 100%;
 }
 .container .box button {
-    transition: 0.5s ease-in-out;
-    background-color: #007bff;
-    border: none;
-    border-radius: 20px;
-    color: #ffffff;
-    cursor: pointer;
-    font-size: 16px;
-    padding: 10px 20px;
-    box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.5), inset  5px 5px 5px rgba(255, 255, 255, 0.5);
+  transition: 0.5s ease-in-out;
+  background-color: #007bff;
+  border: none;
+  border-radius: 20px;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 10px 20px;
+  box-shadow:
+    3px 3px 0px rgba(0, 0, 0, 0.5),
+    inset 5px 5px 5px rgba(255, 255, 255, 0.5);
 }
 .container .box button:hover {
-    background-color: #0056b3;
-    animation-duration: 1s;
+  background-color: #0056b3;
+  animation-duration: 1s;
 }
 .container .box a {
-    transition: 0.5s ease-in-out;
-    font-size: 16px;
-    text-decoration: none;
-    background-color: #007bff;
-    color: white;
-    margin-left: 10px;
-    padding: 10px;
-    border-radius: 30px;
-    cursor: pointer;
-    box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.5), inset  5px 5px 5px rgba(255, 255, 255, 0.5);
+  transition: 0.5s ease-in-out;
+  font-size: 16px;
+  text-decoration: none;
+  background-color: #007bff;
+  color: white;
+  margin-left: 10px;
+  padding: 10px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow:
+    3px 3px 0px rgba(0, 0, 0, 0.5),
+    inset 5px 5px 5px rgba(255, 255, 255, 0.5);
 }
 .container .box a:hover {
-    background-color: #0056b3;
-    animation-duration: 1s;
+  background-color: #0056b3;
+  animation-duration: 1s;
 }

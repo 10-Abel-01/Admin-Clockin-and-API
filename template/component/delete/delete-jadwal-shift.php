@@ -17,4 +17,3 @@ if (isset($_GET['id_jadwal'])) {
     $stmt->close();
 }
 $conn->close();
-?>

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
 
 * {
   box-sizing: border-box;
@@ -12,7 +12,6 @@ body {
   line-height: 1.6;
   overflow-x: hidden;
 }
-
 
 /* konten utama */
 .container {
@@ -96,7 +95,6 @@ button.btn-danger {
 button.btn:hover {
   opacity: 0.8;
 }
-
 
 /* RESPONSIF */
 @media (max-width: 768px) {

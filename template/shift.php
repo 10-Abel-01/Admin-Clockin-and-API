@@ -19,24 +19,24 @@ include "component/auth-check.php";
   ?>
   <div class="ck-content">
     <?php if (isset($_GET['status'])): ?>
-        <?php if (isset($_GET['status'])): ?>
-            <?php if ($_GET['status'] == 'used_by_employee'): ?>
-              <div class="alert alert-danger alert-dismissible fade show" role="alert">
-                <strong>Gagal Hapus!</strong> Seorang karyawan sedang menggunakan Shift ini pada data Absensinya. Data ini tidak boleh dihapus demi integritas laporan.
-                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-              </div>
-            <?php elseif ($_GET['status'] == 'used_in_monthly'): ?>
-              <div class="alert alert-warning alert-dismissible fade show" role="alert">
-                <strong>Gagal Hapus!</strong> Shift ini masih terdaftar di jadwal bulanan. Hapus jadwal bulanan terlebih dahulu.
-                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-              </div>
-            <?php elseif ($_GET['status'] == 'deleted'): ?>
-              <div class="alert alert-success alert-dismissible fade show" role="alert">
-                Data shift berhasil dihapus!
-                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-              </div>
-            <?php endif; ?>
+      <?php if (isset($_GET['status'])): ?>
+        <?php if ($_GET['status'] == 'used_by_employee'): ?>
+          <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <strong>Gagal Hapus!</strong> Seorang karyawan sedang menggunakan Shift ini pada data Absensinya. Data ini tidak boleh dihapus demi integritas laporan.
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+          </div>
+        <?php elseif ($_GET['status'] == 'used_in_monthly'): ?>
+          <div class="alert alert-warning alert-dismissible fade show" role="alert">
+            <strong>Gagal Hapus!</strong> Shift ini masih terdaftar di jadwal bulanan. Hapus jadwal bulanan terlebih dahulu.
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+          </div>
+        <?php elseif ($_GET['status'] == 'deleted'): ?>
+          <div class="alert alert-success alert-dismissible fade show" role="alert">
+            Data shift berhasil dihapus!
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+          </div>
         <?php endif; ?>
+      <?php endif; ?>
     <?php endif; ?>
     <div class="container mt-4">
       <h1 style="text-align: center;">Buat shift karyawan</h1><br>

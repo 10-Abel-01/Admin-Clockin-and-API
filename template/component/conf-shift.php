@@ -17,8 +17,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         header("Location: ../shift.php?status=error");
         exit();
     }
-    
+
     $stmt->close();
 }
 $conn->close();
-?>

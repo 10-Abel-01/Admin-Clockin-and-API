@@ -8,4 +8,3 @@ if ($karyawanResult && $karyawanResult->num_rows > 0) {
         echo '<option value="' . htmlspecialchars($karyawanRow['id_karyawan']) . '">' . htmlspecialchars($karyawanRow['nama_karyawan']) . '</option>';
     }
 }
-?>

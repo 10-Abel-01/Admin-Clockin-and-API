@@ -7,10 +7,10 @@ $base_url = '/clockin';
 
 if (!isset($_SESSION['loggedin']) || $_SESSION['loggedin'] !== true) {
     $_SESSION = array();
-    session_destroy(); 
+    session_destroy();
     session_start();
     $_SESSION['error'] = 'Silakan login terlebih dahulu untuk mengakses dashboard.';
-    
+
     header('Location: ' . $base_url . '/index.php');
     exit;
 }

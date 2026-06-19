@@ -15,7 +15,7 @@ include "component/auth-check.php";
 </head>
 
 <body>
-  <?php 
+  <?php
   include "navbar.php";
   ?>
 

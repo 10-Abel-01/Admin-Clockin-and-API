@@ -29,7 +29,7 @@ if ($result->num_rows > 0) {
       $id_bersih = preg_replace("/[^a-zA-Z0-9]/", "", $current_jabatan);
 
       echo "<div class='detail-jabatan border p-3 mb-4 bg-light rounded shadow-sm'>";
-      
+
       echo "<h2 style='text-align: center;' class='mb-3'>Jabatan: " . htmlspecialchars($current_jabatan) . "</h2>";
       echo "<button style='margin: 20px;' onclick=\"exportToExcel('table-$id_bersih', '$current_jabatan')\" 
                           class='btn btn-success btn-sm mb-3 m-3'>

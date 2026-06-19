@@ -41,7 +41,6 @@ if (isset($_GET['year'])) {
 
     echo json_encode($data);
     $stmt->close();
-
 } else {
     $query = "SELECT YEAR(tanggal_hadir) as year FROM absensi 
               UNION 

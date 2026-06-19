@@ -23,7 +23,7 @@ if ($id_shift) {
     $check_relasi = $conn->prepare("SELECT id_jadwal_shift_bulanan FROM jadwal_shift_bulanan WHERE jadwal_bulanan = ?");
     $check_relasi->bind_param("s", $nama_jadwal);
     $check_relasi->execute();
-    
+
     if ($check_relasi->get_result()->num_rows > 0) {
         header("Location: ../../shift.php?status=used_in_monthly");
         exit();
